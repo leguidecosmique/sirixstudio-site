@@ -1,0 +1,11 @@
+# Accueil autorisé. Chaque aperçu de cabinet est un sous-chemin
+# (convention : slug = nom en minuscules, tirets si composé, sans préfixe maitre-).
+# Les maquettes portent aussi une balise meta noindex,nofollow.
+User-agent: *
+Allow: /$
+Allow: /index.html
+Disallow: /hassler/
+Disallow: /chieudji-kakanou/
+Disallow: /sirixstudio-site/hassler/
+Disallow: /sirixstudio-site/chieudji-kakanou/
+Disallow: /
