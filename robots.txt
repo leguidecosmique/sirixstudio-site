@@ -8,4 +8,12 @@ Disallow: /hassler/
 Disallow: /chieudji-kakanou/
 Disallow: /sirixstudio-site/hassler/
 Disallow: /sirixstudio-site/chieudji-kakanou/
+Disallow: /lg-legal/
+Disallow: /sirixstudio-site/lg-legal/
+Disallow: /hedouin/
+Disallow: /sirixstudio-site/hedouin/
+Disallow: /laurence-martin/
+Disallow: /sirixstudio-site/laurence-martin/
+Disallow: /gautier-lair/
+Disallow: /sirixstudio-site/gautier-lair/
 Disallow: /
