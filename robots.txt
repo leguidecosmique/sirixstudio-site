@@ -16,8 +16,6 @@ Disallow: /laurence-martin/
 Disallow: /sirixstudio-site/laurence-martin/
 Disallow: /gautier-lair/
 Disallow: /sirixstudio-site/gautier-lair/
-Disallow: /durant/
-Disallow: /sirixstudio-site/durant/
 Disallow: /roseau/
 Disallow: /sirixstudio-site/roseau/
 Disallow: /villalongue/
