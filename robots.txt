@@ -24,4 +24,10 @@ Disallow: /villalongue/
 Disallow: /sirixstudio-site/villalongue/
 Disallow: /fayat/
 Disallow: /sirixstudio-site/fayat/
+Disallow: /viel-tirel/
+Disallow: /sirixstudio-site/viel-tirel/
+Disallow: /ksr-avocats/
+Disallow: /sirixstudio-site/ksr-avocats/
+Disallow: /dury-gherrak/
+Disallow: /sirixstudio-site/dury-gherrak/
 Disallow: /
