@@ -30,4 +30,8 @@ Disallow: /dury-gherrak/
 Disallow: /sirixstudio-site/dury-gherrak/
 Disallow: /biville/
 Disallow: /sirixstudio-site/biville/
+Disallow: /pontfarcy/
+Disallow: /sirixstudio-site/pontfarcy/
+Disallow: /picard/
+Disallow: /sirixstudio-site/picard/
 Disallow: /
