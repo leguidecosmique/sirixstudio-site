@@ -34,4 +34,10 @@ Disallow: /pontfarcy/
 Disallow: /sirixstudio-site/pontfarcy/
 Disallow: /picard/
 Disallow: /sirixstudio-site/picard/
+Disallow: /desmaison/
+Disallow: /sirixstudio-site/desmaison/
+Disallow: /nemesya/
+Disallow: /sirixstudio-site/nemesya/
+Disallow: /labrousse-bacq/
+Disallow: /sirixstudio-site/labrousse-bacq/
 Disallow: /
