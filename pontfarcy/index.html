@@ -260,6 +260,12 @@ summary .ex{display:block;font:600 11px/1.4 var(--sans);letter-spacing:.08em;tex
  .callbar .c1{background:var(--brand);color:var(--paper)}
  .callbar .c2{color:var(--brand)}
 }
+/* photo optionnelle dans le heros (09/12, cadre 10/12) : portrait dans le cadre du monogramme, memes bordures et tons.
+   Les photos des fiches de l'Ordre sont petites (300 px) : on les affiche au plus pres de leur taille native pour rester net. */
+.hero-art.has-photo{padding:22px}
+.photo-frame{border:1px solid var(--accent);padding:10px;width:100%;max-width:var(--pw,340px);box-sizing:border-box}
+.hero-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%}
+@media(max-width:600px){.photo-frame{max-width:min(var(--pw,340px),300px)}}
 </style>
 </head>
 <body id="haut">
@@ -294,8 +300,8 @@ summary .ex{display:block;font:600 11px/1.4 var(--sans);letter-spacing:.08em;tex
       </div>
       <p class="hero-address">15 avenue Pierre Mendès France, 1er étage<br><span class="nb">72000 Le Mans</span></p>
     </div>
-    <figure class="hero-art">
-      <div class="mono-big" aria-hidden="true">CP</div>
+    <figure class="hero-art has-photo">
+      <div class="photo-frame" style="--pw:322px"><img class="hero-photo" src="photo.jpg" alt="Maître Christine de Pontfarcy" style="object-position:50% 50%;aspect-ratio:1/1" decoding="async"></div>
     </figure>
   </section>
 
