@@ -60,4 +60,14 @@ Disallow: /marteau/
 Disallow: /sirixstudio-site/marteau/
 Disallow: /chamon/
 Disallow: /sirixstudio-site/chamon/
+Disallow: /arakelian/
+Disallow: /sirixstudio-site/arakelian/
+Disallow: /attal/
+Disallow: /sirixstudio-site/attal/
+Disallow: /aucher/
+Disallow: /sirixstudio-site/aucher/
+Disallow: /azou-goyema/
+Disallow: /sirixstudio-site/azou-goyema/
+Disallow: /azoulay/
+Disallow: /sirixstudio-site/azoulay/
 Disallow: /
